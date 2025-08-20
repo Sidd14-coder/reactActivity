@@ -1,0 +1,20 @@
+.div-container{
+    background-color: white;
+    color: black;
+    width: 350px;
+}
+
+.div-container h1{
+    background-color: white;
+    color: black;
+    width: 350px;
+    font-size: px;
+}
+
+#user-img{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border-style: solid;
+}
